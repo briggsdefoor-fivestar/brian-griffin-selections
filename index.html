@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bathroom Remodel Selections | Five Star Bath Solutions of Central Alabama</title>
+<style>
+  :root {
+    --teal: #0f766e;
+    --teal2: #14b8a6;
+    --ink: #12302e;
+    --muted: #4b635f;
+    --line: #d7e6e3;
+    --bg: #f4faf9;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.45;
+    padding-bottom: 168px;
+  }
+  header {
+    background: #fff;
+    border-bottom: 4px solid var(--teal2);
+    padding: 18px 16px 16px;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  .logo { width: 210px; height: auto; display: block; margin-bottom: 10px; }
+  h1 { font-size: 1.55rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .brand { color: var(--teal); font-weight: 700; margin: 0 0 8px; }
+  .lead { margin: 0; color: var(--muted); font-size: 0.98rem; }
+  main { padding: 18px 14px 8px; }
+  h2 { font-size: 1.25rem; margin: 22px 0 6px; }
+  .sub { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+  .tabs button {
+    border: 1px solid var(--teal);
+    background: #fff;
+    color: var(--teal);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 0.95rem;
+    font-weight: 650;
+  }
+  .tabs button[aria-pressed="true"] { background: var(--teal); color: #fff; }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  @media (min-width: 680px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 980px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 2px rgba(15, 118, 110, 0.06);
+  }
+  .card.picked { outline: 3px solid var(--teal2); }
+  .photo {
+    background: #fff;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .photo img { width: 100%; height: 100%; object-fit: contain; }
+  .body { padding: 12px 12px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .kicker { color: var(--teal); font-size: 0.78rem; font-weight: 750; text-transform: uppercase; letter-spacing: 0.04em; }
+  h3 { font-size: 1.02rem; margin: 0; }
+  .meta { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  .price { margin: 2px 0 0; font-size: 1.15rem; font-weight: 750; }
+  .note { margin: 0; font-size: 0.86rem; color: #7a4b00; }
+  .actions { display: flex; gap: 8px; margin-top: auto; padding-top: 8px; flex-wrap: wrap; }
+  .btn, .linkbtn {
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid var(--teal);
+    cursor: pointer;
+  }
+  .btn { background: var(--teal); color: #fff; flex: 1; }
+  .btn.selected { background: #115e59; }
+  .linkbtn { background: #fff; color: var(--teal); }
+  .fallback {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 14px;
+    margin: 22px 0 8px;
+  }
+  .fallback a { color: var(--teal); font-weight: 700; }
+  footer { padding: 8px 14px 20px; color: var(--muted); font-size: 0.92rem; }
+  .bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: #0b3b38;
+    color: #fff;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    box-shadow: 0 -6px 18px rgba(0,0,0,0.18);
+  }
+  .bar .wrap { display: grid; gap: 6px; }
+  .bar p { margin: 0; font-size: 0.9rem; }
+  .bar strong { color: #99f6e4; }
+  .bar button {
+    background: var(--teal2);
+    color: #062e2b;
+    border: 0;
+    border-radius: 10px;
+    padding: 11px 12px;
+    font-weight: 800;
+    font-size: 1rem;
+  }
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 176px;
+    transform: translateX(-50%);
+    background: #12302e;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: none;
+    z-index: 5;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img class="logo" src="./images/logo.png" alt="Five Star Bath Solutions">
+    <h1>Bathroom Remodel Selections</h1>
+    <p class="brand">Five Star Bath Solutions of Central Alabama</p>
+    <p class="lead">Browse in stock and quick delivery options from Home Depot for the Prattville store (#0806) and Montgomery store (#0883) area. Tap a vanity and a flooring, then copy your picks and text or email them to Briggs.</p>
+  </div>
+</header>
+<main class="wrap">
+  <h2>Vanities with tops</h2>
+  <p class="sub">Single sink vanities in 24 inch and 30 inch widths. Faucets are not included. Home Depot prices checked December 29, 2026. Store prices and stock can change, so we will confirm availability before ordering.</p>
+  <div class="tabs" role="tablist" aria-label="Vanity width">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="24" aria-pressed="false">24 inch</button>
+    <button type="button" data-filter="30" aria-pressed="false">30 inch</button>
+  </div>
+  <div class="grid" id="vanityGrid"></div>
+
+  <h2>LifeProof waterproof luxury vinyl plank</h2>
+  <p class="sub">Popular LifeProof colors from Home Depot. Prices are shown per square foot and per case. We will confirm local stock before ordering.</p>
+  <div class="grid" id="floorGrid"></div>
+
+  <div class="fallback">
+    <p><strong>Want to see more?</strong> These Home Depot pages show live in stock and pickup options. Set the store to Prattville (#0806) or Montgomery (#0883).</p>
+    <p><a href="https://www.homedepot.com/b/Bath-Bathroom-Vanities-Bathroom-Vanities-with-Tops/Pick-Up-Today/N-5yc1vZcfw5Z1z175a5" target="_blank" rel="noopener">More vanities with tops at Home Depot</a></p>
+    <p><a href="https://www.homedepot.com/b/Flooring-Vinyl-Flooring-Vinyl-Plank-Flooring/Lifeproof/Pick-Up-Today/N-5yc1vZbzjzZnv7Z1z175a5" target="_blank" rel="noopener">More LifeProof flooring at Home Depot</a></p>
+  </div>
+</main>
+<footer class="wrap">
+  <p>When you have your picks, text or email Briggs and we will check availability and order them for your job.</p>
+</footer>
+
+<div class="bar" role="status">
+  <div class="wrap">
+    <p><strong>Your picks</strong></p>
+    <p id="pickVanity">Vanity: none selected yet</p>
+    <p id="pickFloor">Flooring: none selected yet</p>
+    <button type="button" id="copyBtn">Copy My Picks</button>
+  </div>
+</div>
+<div class="toast" id="toast">Copied. Paste it in a text to Briggs.</div>
+
+<script>
+const vanities = [
+  {id:"v1", width:24, brand:"Home Decorators Collection", name:"Tupelo 24 inch White Vanity with White Engineered Stone Top", finish:"White", dims:"24 in. W x 19 in. D x 34.5 in. H", price:"$319.00", model:"Tupelo 24W", internet:"324252519", img:"./images/tupelo-24.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Tupelo-24-in-Single-Sink-Freestanding-White-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Tupelo-24W/324252519"},
+  {id:"v2", width:24, brand:"Glacier Bay", name:"Ardwick 24 inch Mocha Walnut Vanity with White Ceramic Top", finish:"Mocha Walnut", dims:"24 in. single sink", price:"$329.99", model:"32203", internet:"333408923", img:"./images/ardwick-24.jpg", url:"https://www.homedepot.com/p/Glacier-Bay-Ardwick-24-in-Single-Sink-Mocha-Walnut-Bath-Vanity-with-White-Ceramic-Top-Assembled-32203/333408923"},
+  {id:"v3", width:24, brand:"Home Decorators Collection", name:"Doveton 24 inch White Vanity with White Engineered Marble Top", finish:"White", dims:"24 in. W x 19 in. D x 34 in. H", price:"$349.00", model:"Doveton 24W", internet:"324252515", img:"./images/doveton-24.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Doveton-24-in-Single-Sink-Freestanding-White-Bath-Vanity-with-White-Engineered-Marble-Top-Assembled-Doveton-24W/324252515"},
+  {id:"v4", width:24, brand:"Glacier Bay", name:"Riley 24 inch Spiced Walnut Vanity with White Engineered Stone Top", finish:"Spiced Walnut", dims:"24 in. W x 19 in. D x 34.5 in. H", price:"$349.00", model:"Riley 24SW", internet:"337369692", img:"./images/riley-24.jpg", url:"https://www.homedepot.com/p/Glacier-Bay-Riley-24-in-Single-Sink-Freestanding-Spiced-Walnut-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Riley-24SW/337369692"},
+  {id:"v5", width:24, brand:"Home Decorators Collection", name:"Beaufort 24 inch Black Vanity with White Engineered Stone Top", finish:"Black", dims:"24 in. W x 19 in. D x 34.5 in. H", price:"$379.00", model:"Beaufort 24EW", internet:"327152544", img:"./images/beaufort-24-black.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Beaufort-24-in-Single-Sink-Freestanding-Black-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Beaufort-24EW/327152544"},
+  {id:"v6", width:24, brand:"Home Decorators Collection", name:"Beaufort 24 inch Midnight Blue Vanity with White Engineered Stone Top", finish:"Midnight Blue", dims:"24 in. W x 19 in. D x 34.5 in. H", price:"$399.00", model:"Beaufort 24MB", internet:"317341688", img:"./images/beaufort-24-blue.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Beaufort-24-in-Single-Sink-Freestanding-Midnight-Blue-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Beaufort-24MB/317341688"},
+  {id:"v7", width:30, brand:"Glacier Bay", name:"Huckleberry 30 inch White Vanity with White Engineered Stone Top", finish:"White", dims:"30 in. W x 19 in. D x 34.5 in. H", price:"$379.00", model:"Huckleberry 30W", internet:"332067766", img:"./images/huckleberry-30.jpg", url:"https://www.homedepot.com/p/Glacier-Bay-Huckleberry-30-in-Single-Sink-White-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Huckleberry-30W/332067766"},
+  {id:"v8", width:30, brand:"Glacier Bay", name:"Brindley 30 inch Weathered Gray Vanity with White Engineered Stone Top", finish:"Weathered Gray", dims:"30 in. W x 20 in. D x 35 in. H", price:"$399.00", model:"HDBD30VG-G", internet:"329298632", img:"./images/brindley-30-gray.jpg", url:"https://www.homedepot.com/p/Glacier-Bay-Brindley-30-in-Single-Sink-Freestanding-Weathered-Gray-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-HDBD30VG-G/329298632"},
+  {id:"v9", width:30, brand:"Home Decorators Collection", name:"Beaufort 30 inch Black Vanity with White Engineered Stone Top", finish:"Black", dims:"30 in. single sink", price:"$439.00", model:"Beaufort 30EW", internet:"330367740", img:"./images/beaufort-30-black.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Beaufort-30-in-Single-Sink-Freestanding-Black-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Beaufort-30EW/330367740"},
+  {id:"v10", width:30, brand:"Home Decorators Collection", name:"Autumn 30 inch Gray Vanity with White Engineered Stone Top", finish:"Gray", dims:"30 in. W x 19 in. D x 34.5 in. H", price:"$449.00", model:"Autumn 30GR", internet:"332067767", img:"./images/autumn-30.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Autumn-30-in-Single-Sink-Freestanding-Gray-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Autumn-30GR/332067767"},
+  {id:"v11", width:30, brand:"Home Decorators Collection", name:"Burwood 30 inch Seadrift Vanity with Black Marquina Quartz Top", finish:"Seadrift", dims:"30 in. W x 22 in. D x 35 in. H", price:"$454.65", model:"TJ-0403V3022BE", internet:"329945823", img:"./images/burwood-30.jpg", url:"https://www.homedepot.com/p/Home-Decorators-Collection-Burwood-30-in-Single-Sink-Freestanding-Bathroom-Vanity-in-Seadrift-with-Black-Marquina-Quartz-Top-Assembled-TJ-0403V3022BE/329945823", note:"Clearance price. Limited quantities."},
+  {id:"v12", width:30, brand:"Glacier Bay", name:"Korra 30 inch Vintage Blue Vanity with White Engineered Stone Top", finish:"Vintage Blue", dims:"30 in. W x 19 in. D x 34.5 in. H", price:"$479.00", model:"Korra 30VB", internet:"339656343", img:"./images/korra-30-blue.jpg", url:"https://www.homedepot.com/p/Glacier-Bay-Korra-30-in-Single-Sink-Freestanding-Vintage-Blue-Bath-Vanity-with-White-Engineered-Stone-Top-Assembled-Korra-30VB/339656343"}
+];
+
+const floors = [
+  {id:"f1", name:"Sterling Oak", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"I966106LP", internet:"309083456", img:"./images/sterling-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Sterling-Oak-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sqft-case-I966106LP/309083456"},
+  {id:"f2", name:"Fresh Oak", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"I96711LP", internet:"309083453", img:"./images/fresh-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Fresh-Oak-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sqft-case-I96711LP/309083453"},
+  {id:"f3", name:"Trail Oak", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"I96713LP", internet:"311573425", img:"./images/trail-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Trail-Oak-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sqft-case-I96713LP/311573425"},
+  {id:"f4", name:"Dusk Cherry", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"I06204LP", internet:"311573441", img:"./images/dusk-cherry.jpg", url:"https://www.homedepot.com/p/Lifeproof-Dusk-Cherry-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sqft-case-I06204LP/311573441"},
+  {id:"f5", name:"Butler Hickory", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"I862298L6", internet:"327186723", img:"./images/butler-hickory.jpg", url:"https://www.homedepot.com/p/Lifeproof-Butler-Hickory-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sq-ft-Case-I862298L6/327186723"},
+  {id:"f6", name:"Harvest Hues Oak", wear:"22 mil wear layer", size:"9 in. W x 48 in. L", coverage:"18 sq. ft. per case", sqft:"$2.99 per sq. ft.", casePrice:"$53.76 per case", model:"HLVSPC065-C", internet:"327904485", img:"./images/harvest-hues-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Harvest-Hues-Oak-22-MIL-x-9-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-18-sq-ft-case-HLVSPC065-C/327904485"},
+  {id:"f7", name:"Pinecrest Place Oak", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.99 per sq. ft.", casePrice:"$60.09 per case", model:"I233111L", internet:"327716118", img:"./images/pinecrest-place-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Pinecrest-Place-Oak-22-MIL-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sq-ft-case-I233111L/327716118"},
+  {id:"f8", name:"Navarra Maple", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.99 per sq. ft.", casePrice:"$60.09 per case", model:"IT13126L", internet:"325477212", img:"./images/navarra-maple.jpg", url:"https://www.homedepot.com/p/Lifeproof-Navarra-Maple-22-mil-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sq-ft-case-IT13126L/325477212"},
+  {id:"f9", name:"Vesinet Oak", wear:"22 mil wear layer", size:"8.7 in. W x 48 in. L", coverage:"20.1 sq. ft. per case", sqft:"$2.98 per sq. ft.", casePrice:"$59.97 per case", model:"IT7101702L", internet:"325477213", img:"./images/vesinet-oak.jpg", url:"https://www.homedepot.com/p/Lifeproof-Vesinet-Oak-22-mil-x-8-7-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-20-1-sq-ft-case-IT7101702L/325477213"},
+  {id:"f10", name:"Sundance Canyon Hickory", wear:"22 mil wear layer", size:"7.1 in. W x 48 in. L", coverage:"19.05 sq. ft. per case", sqft:"$2.99 per sq. ft.", casePrice:"$56.95 per case", model:"HLVSPC030-C", internet:"316580534", img:"./images/sundance-canyon-hickory.jpg", url:"https://www.homedepot.com/p/Lifeproof-Sundance-Canyon-Hickory-22-MIL-x-7-1-in-W-x-48-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-19-05-sqft-case-HLVSPC030-C/316580534"}
+];
+
+let pickedVanity = null;
+let pickedFloor = null;
+let filter = "all";
+
+function vanityCard(v) {
+  const picked = pickedVanity && pickedVanity.id === v.id;
+  return '<article class="card' + (picked ? ' picked' : '') + '" data-width="' + v.width + '">' +
+    '<div class="photo"><img src="' + v.img + '" alt="' + v.name + '" loading="lazy"></div>' +
+    '<div class="body">' +
+    '<div class="kicker">' + v.width + ' inch, ' + v.finish + '</div>' +
+    '<h3>' + v.name + '</h3>' +
+    '<p class="meta">' + v.brand + '</p>' +
+    '<p class="meta">' + v.dims + '</p>' +
+    '<p class="meta">Model ' + v.model + ', Internet # ' + v.internet + '</p>' +
+    '<p class="price">' + v.price + '</p>' +
+    (v.note ? '<p class="note">' + v.note + '</p>' : '') +
+    '<p class="meta">Home Depot option. We will confirm Prattville or Montgomery availability before ordering.</p>' +
+    '<div class="actions">' +
+    '<button type="button" class="btn' + (picked ? ' selected' : '') + '" data-vanity="' + v.id + '">' + (picked ? 'Selected' : 'Select this vanity') + '</button>' +
+    '<a class="linkbtn" href="' + v.url + '" target="_blank" rel="noopener">View on Home Depot</a>' +
+    '</div></div></article>';
+}
+
+function floorCard(f) {
+  const picked = pickedFloor && pickedFloor.id === f.id;
+  return '<article class="card' + (picked ? ' picked' : '') + '">' +
+    '<div class="photo"><img src="' + f.img + '" alt="LifeProof ' + f.name + ' flooring" loading="lazy"></div>' +
+    '<div class="body">' +
+    '<div class="kicker">LifeProof</div>' +
+    '<h3>' + f.name + '</h3>' +
+    '<p class="meta">' + f.wear + ', ' + f.size + '</p>' +
+    '<p class="meta">' + f.coverage + '</p>' +
+    '<p class="meta">Model ' + f.model + ', Internet # ' + f.internet + '</p>' +
+    '<p class="price">' + f.sqft + '</p>' +
+    '<p class="meta">' + f.casePrice + '</p>' +
+    '<p class="meta">Home Depot option. We will confirm Prattville or Montgomery availability before ordering.</p>' +
+    '<div class="actions">' +
+    '<button type="button" class="btn' + (picked ? ' selected' : '') + '" data-floor="' + f.id + '">' + (picked ? 'Selected' : 'Select this flooring') + '</button>' +
+    '<a class="linkbtn" href="' + f.url + '" target="_blank" rel="noopener">View on Home Depot</a>' +
+    '</div></div></article>';
+}
+
+function render() {
+  const vg = document.getElementById("vanityGrid");
+  vg.innerHTML = vanities.filter(v => filter === "all" || String(v.width) === filter).map(vanityCard).join("");
+  document.getElementById("floorGrid").innerHTML = floors.map(floorCard).join("");
+  document.getElementById("pickVanity").textContent = pickedVanity ? ("Vanity: " + pickedVanity.name + " (Model " + pickedVanity.model + ", Internet # " + pickedVanity.internet + ")") : "Vanity: none selected yet";
+  document.getElementById("pickFloor").textContent = pickedFloor ? ("Flooring: LifeProof " + pickedFloor.name + " (Model " + pickedFloor.model + ", Internet # " + pickedFloor.internet + ")") : "Flooring: none selected yet";
+}
+
+document.querySelectorAll(".tabs button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    filter = btn.getAttribute("data-filter");
+    document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+    render();
+  });
+});
+
+document.addEventListener("click", (e) => {
+  const vb = e.target.closest("[data-vanity]");
+  if (vb) {
+    const id = vb.getAttribute("data-vanity");
+    pickedVanity = (pickedVanity && pickedVanity.id === id) ? null : vanities.find(v => v.id === id);
+    render();
+  }
+  const fb = e.target.closest("[data-floor]");
+  if (fb) {
+    const id = fb.getAttribute("data-floor");
+    pickedFloor = (pickedFloor && pickedFloor.id === id) ? null : floors.find(f => f.id === id);
+    render();
+  }
+});
+
+function picksText() {
+  const v = pickedVanity ? (pickedVanity.name + ", Model " + pickedVanity.model + ", Internet # " + pickedVanity.internet) : "No vanity selected yet";
+  const f = pickedFloor ? ("LifeProof " + pickedFloor.name + ", Model " + pickedFloor.model + ", Internet # " + pickedFloor.internet) : "No flooring selected yet";
+  return "Hi Briggs, here are my bathroom picks.\nVanity: " + v + "\nFlooring: " + f;
+}
+
+document.getElementById("copyBtn").addEventListener("click", async () => {
+  const text = picksText();
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (err) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+  const toast = document.getElementById("toast");
+  toast.style.display = "block";
+  setTimeout(() => { toast.style.display = "none"; }, 2200);
+});
+
+render();
+</script>
+</body>
+</html>
